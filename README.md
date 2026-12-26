@@ -1,0 +1,2 @@
+# Intelligent-Smart-Drainage-Monitoring-and-Blockage-Prediction-System-Flow-pressure-
+Intelligent Smart Drainage Monitoring &amp; Blockage Prediction System using flow, pressure, ultrasonic level, and acoustic sensing. Includes a Python physics simulator, ESP32 firmware, ML models (logistic regression, gradient boosting) for early blockage detection, location &amp; time-to-critical prediction, and a live dashboard.
